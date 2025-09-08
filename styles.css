@@ -1,0 +1,107 @@
+/* Reset and Base */
+* {
+  box-sizing: border-box;
+  font-family: Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: beige;
+  margin: 0;
+}
+
+/* Navbar */
+.navbar ul {
+  list-style-type: none;
+  background-color: rgb(204, 187, 187);
+  overflow: hidden;
+  display: flex;
+  flex-wrap: wrap;
+  position: fixed;
+}
+
+.navbar li {
+  flex: 1;
+}
+
+.navbar a {
+  color: rgb(65, 34, 34);
+  text-decoration: none;
+  padding: 15px;
+  display: block;
+  text-align: center;
+}
+
+.navbar a:hover {
+  background-color: rgb(201, 180, 180);
+}
+
+/* Layout */
+main {
+  padding: 20px;
+}
+
+/* Section Layout */
+.section-content {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+/* Figure and Images */
+figure {
+  flex: 1;
+  max-width: 400px;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+figure img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  margin-top: 10px;
+  text-align: center;
+  
+}
+
+/* Text Block */
+.text-block {
+  flex: 2;
+  min-width: 300px;
+  padding: 15px;
+  background-color: #fff0d0;
+  border-radius: 5px;
+  line-height: 1.6;
+}
+
+.text-block h1, .text-block h3 {
+  margin-bottom: 10px;
+}
+
+.year {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .section-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .text-block, figure {
+    width: 100%;
+  }
+}
